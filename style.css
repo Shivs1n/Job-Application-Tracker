@@ -1,0 +1,108 @@
+p{
+    color:white;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+body{
+    background-color: #222;
+}
+.flex-div{
+    display: flex;
+    justify-content: center;
+   
+    
+}
+.main-div{
+    display: flex;
+    flex-direction: column;
+    background-color: #222;
+    height: 400px;
+    width: 300px;
+    margin-top: 35px;
+    box-shadow: -10px 20px 20px rgba(0, 0,0, 0.2);
+    
+}
+.top-div{
+    padding-top:120px;
+    padding-bottom: 40px;
+    padding-left: 40px;
+    font-family: "Inter";
+    line-height: 25px;
+    
+}
+.login{
+    font-weight: 800;
+    font-size: 20px;
+}
+.details{
+    font-size: 9px;
+}
+
+.mid-div{
+    margin-left:40px ;
+}
+input::placeholder{
+    color: white;
+    background-color: #222;
+    font-family: "Inter";
+    font-size: 8px;
+    font-weight: 300;
+    color: gray;
+}
+input{
+    border: none;
+    outline: none;
+    background: transparent;
+    border-bottom:1px solid gray;
+    padding-bottom: 4px;
+}
+.forgot{
+    font-family: "Inter";
+    font-size: 8px;
+    font-weight: 300;
+    color: gray;
+    margin-top:10px;
+    margin-bottom: 18px;
+}
+.login-btn{
+    width:180px;
+    color: white;
+    background-color: blueviolet;
+    border: none;
+    border-radius: 3px;
+    font-size: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.bottom-div{
+    display: inline-block;
+    margin-top:40px;
+}
+.no-account{
+    font-family: "Inter";
+    font-size: 8px;
+    color: gray;
+    display: inline-block;
+    margin-left: 40px;
+}
+.sign-up-btn{
+    color: white;
+    font-family: "Inter";
+    background-color: rgb(71, 70, 70);
+    border: none;
+    font-size: 8px;
+    width:50px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    font-weight: 300;
+    border-radius: 3px;
+    margin-left: 30px;
+}
+
+
+
+
+
+
+
